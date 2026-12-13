@@ -6,7 +6,11 @@
 
 ![Version](https://img.shields.io/badge/version-1.3.0-7654c4) ![Android](https://img.shields.io/badge/Android-11%2B-167348) ![Flutter](https://img.shields.io/badge/UI-Flutter-0969da) ![Kotlin](https://img.shields.io/badge/Android-Kotlin-7654c4)
 
-[How it works](#how-it-works) · [Build an APK](#build-an-apk) · [Set up the tile](#set-up-the-tile) · [Troubleshooting](#troubleshooting) · [Developer guide](#developer-guide)
+[![Download Network Switcher v1.3.0 APK for Android ARM64](https://img.shields.io/badge/Download_APK-v1.3.0-167348?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Rrayan0001/Network_Switcher/releases/download/v1.3.0/Network-Switcher-v1.3.0-arm64.apk)
+
+**ARM64 · Android 11+ · 18.3 MB** · [Release notes & SHA-256](https://github.com/Rrayan0001/Network_Switcher/releases/tag/v1.3.0)
+
+[Set up the tile](#set-up-the-tile) · [How it works](#how-it-works) · [Build an APK](#build-an-apk) · [Troubleshooting](#troubleshooting) · [Developer guide](#developer-guide)
 
 </div>
 
@@ -71,6 +75,8 @@ This opt-in build uses your **local debug certificate**. An in-place update requ
 </details>
 
 ## Set up the tile
+
+Install [Network-Switcher-v1.3.0-arm64.apk](https://github.com/Rrayan0001/Network_Switcher/releases/download/v1.3.0/Network-Switcher-v1.3.0-arm64.apk) on your phone. This test build is signed with an Android debug certificate.
 
 1. Open **Network Switcher → Setup**. Grant phone access so the app can identify the active SIM and report the cellular connection.
 2. Leave **Turn off accessibility after each switch attempt** enabled for on-demand use. The floating Android accessibility shortcut is optional.
