@@ -1,0 +1,4 @@
+<resources>
+    <string name="widget_label">Switch 4G / 5G</string>
+    <string name="switch_description">After you request a switch, reads and taps mobile network settings to change the 4G/5G preference. Screen contents stay on your phone and are not saved.</string>
+</resources>

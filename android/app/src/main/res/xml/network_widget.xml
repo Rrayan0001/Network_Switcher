@@ -1,0 +1,3 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="112dp" android:minHeight="56dp" android:targetCellWidth="2" android:targetCellHeight="1"
+    android:initialLayout="@layout/network_widget" android:updatePeriodMillis="0" android:widgetCategory="home_screen" />
